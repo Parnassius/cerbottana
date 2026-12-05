@@ -1,7 +1,7 @@
 [project]
 name = "cerbottana"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "aiohttp",
     "domify",
@@ -47,7 +47,7 @@ allow-direct-references = true
 
 
 [tool.mypy]
-python_version = "3.14"
+python_version = "3.15"
 strict = true
 implicit_reexport = true
 
