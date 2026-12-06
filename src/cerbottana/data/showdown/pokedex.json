@@ -20271,8 +20271,7 @@
       "spe": 67
     },
     "abilities": {
-      "0": "Flash Fire",
-      "H": "Flame Body"
+      "0": "Water Compaction"
     },
     "heightm": 2.8,
     "weightkg": 570,
@@ -41796,8 +41795,7 @@
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
@@ -41826,8 +41824,7 @@
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
@@ -41856,8 +41853,7 @@
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
